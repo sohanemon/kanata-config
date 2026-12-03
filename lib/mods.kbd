@@ -47,8 +47,7 @@
 (defaliasenvcond (KANATA_TOUCHPAD_MOD 1)
   ;; NOTE: Enable mouse-button holds only when touchpad mode is requested.
   draw-mod (tap-hold-release $tt $ht use-defsrc (multi use-defsrc mlft))
-  scroll-mod (tap-hold-release $tt $ht (tap-dance $ht caps) (multi use-defsrc mmid))
-  r
+  scroll-mod (tap-hold-release $tt $ht (tap-dance $ht (caps)) (multi use-defsrc mmid))
 )
 
 (defaliasenvcond (KANATA_TOUCHPAD_MOD 0)

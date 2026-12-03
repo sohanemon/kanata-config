@@ -1,5 +1,5 @@
 (deflayermap (default)
-  esc   hold
+  esc   (tap-hold-release $tt $ht f23 f24)
 
   grv   @grv
   tab   @tab
