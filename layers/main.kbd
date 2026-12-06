@@ -17,7 +17,7 @@
   '     @'
   ret   @ret
   lmet  @meta
-  spc   @space
+  spc   (fork @space spc (lsft rsft))
 
   lctl  @draw-mod
   rctl  @draw-mod
