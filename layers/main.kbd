@@ -79,11 +79,17 @@
 (deflayermap (command_layer)
   4  (macro (unmod lsft end) (unmod del))
   0  (unmod lctl lsft bspc)
-  w  (unmod lctl del)
+  w  del
   h  (unmod bspc)
   j  (unmod lsft ret)
   l  (unmod del)
-  b  (unmod lctl bspc)
+  b  bspc
+
+  ;; mouse layer
+  e  (multi (release-key rctl) @mwu)
+  d  (multi (release-key rctl) @mwd)
+  s  (multi (release-key rctl) @mwl)
+  f  (multi (release-key rctl) @mwr)
 )
 
 (deflayermap (super_layer)

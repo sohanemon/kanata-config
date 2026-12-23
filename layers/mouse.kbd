@@ -35,12 +35,6 @@
   d       @ms↓
   f       @ms→
          
-  ;;     scroll
-  q       @mwu
-  a       @mwd
-  w       @mwl
-  r       @mwr
-         
   _       XX
 
   spc     mlft
