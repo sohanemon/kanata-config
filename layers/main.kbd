@@ -14,7 +14,7 @@
   k     @k
   l     @l
   scln  @scln
-  '     @'
+  m     @m
   ret   @ret
   lmet  @meta
   spc   (fork @space spc (lsft rsft))

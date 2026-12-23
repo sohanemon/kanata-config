@@ -42,7 +42,7 @@
 (t! mod k _ rsft)
 (t! mod l _ @ralt)
 (t! mod scln (fork _ (multi _ sldr) (lsft rsft)) (multi rmet @sup))
-(t! mod ' _ (layer-while-held mouse_layer))
+(t! mod m _ (layer-while-held mouse_layer))
 
 (defaliasenvcond (KANATA_TOUCHPAD_MOD 1)
   ;; NOTE: Enable mouse-button holds only when touchpad mode is requested.

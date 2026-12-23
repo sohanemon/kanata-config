@@ -26,25 +26,25 @@
 
 (deflayermap (mouse_layer)
   ;; NOTE: j/k scale movement + scroll: j=50%, k=300%
-  j   (multi (movemouse-speed 50) (mousewheel-speed 20))
-  k   (multi (movemouse-speed 200) (mousewheel-speed 150))
-  l   (multi (movemouse-speed 300) (mousewheel-speed 300))
+  k      (multi (movemouse-speed 30) (mousewheel-speed 10))
+  l      (multi (movemouse-speed 50) (mousewheel-speed 20))
+  scln   (multi (movemouse-speed 200) (mousewheel-speed 150))
 
-  e   @ms↑
-  s   @ms←
-  d   @ms↓
-  f   @ms→
+  e       @ms↑
+  s       @ms←
+  d       @ms↓
+  f       @ms→
+         
+  ;;     scroll
+  q       @mwu
+  a       @mwd
+  w       @mwl
+  r       @mwr
+         
+  _       XX
 
-  ;; scroll
-  q   @mwu
-  a   @mwd
-  w   @mwl
-  r   @mwr
-
-  _   XX
-
-  spc  mlft
-  caps mlft
-  lsft mrgt
-  tab  mmid
+  spc     mlft
+  caps    mlft
+  lsft    mrgt
+  tab     mmid
 )
